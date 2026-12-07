@@ -1,0 +1,20 @@
+{
+  "name": "open_spiel",
+  "package": "open-spiel",
+  "version": "1.0.0",
+  "title": "مكتبة open_spiel — مكتبة open_spiel للغة APL للغة APL",
+  "description": "مكتبة open_spiel للغة APL. كلمات عربية للغة APL تلف حزمة open_spiel.",
+  "entry": "open_spiel_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "open-spiel"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "open_spiel"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-open_spiel"
+}
